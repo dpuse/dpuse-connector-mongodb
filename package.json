@@ -1,6 +1,6 @@
 {
     "name": "@dpuse/dpuse-connector-mongodb",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "private": false,
     "description": "Reads collections from a MongoDB database.",
     "license": "MIT",

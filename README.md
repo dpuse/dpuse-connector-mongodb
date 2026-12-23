@@ -6,7 +6,6 @@
 [![CI](https://github.com/dpuse/dpuse-connector-mongodb/actions/workflows/ci.yml/badge.svg)](https://github.com/dpuse/dpuse-connector-mongodb/actions/workflows/ci.yml)
 [![CodeQL](https://github.com/dpuse/dpuse-connector-mongodb/actions/workflows/codeql.yml/badge.svg)](https://github.com/dpuse/dpuse-connector-mongodb/security/code-scanning)
 ![Coverage](https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdpuse%2Fdpuse-connector-mongodb%2Fmain%2Fcode-health-reports%2Fvitest%2Fbadge.json)
-[![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=dpuse_dpuse-connector-mongodb&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=dpuse_dpuse-connector-mongodb)
 [![DPUse version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.dpuse.app%2Fconfigs%2Fdpuse-connector-mongodb&query=%24.data.version&prefix=v&label=DPUse&color=blue)](https://github.com/dpuse/dpuse-connector-mongodb/releases/latest)
 
 Reads collections from a MongoDB database.
@@ -144,7 +143,7 @@ This section is updated each time `npm run document` is run. Settings come from 
 | Check         | Status | What it does                                                                                                                                                                                                                                                                                                             |
 | :------------ | :----- | :----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Linting       | ✅ On  | [ESLint](https://eslint.org) checks the code for errors and style problems, and the [TypeScript](https://www.typescriptlang.org/) compiler type-checks the whole project. Part of the [CI workflow](https://github.com/dpuse/dpuse-connector-mongodb/actions/workflows/ci.yml) on every push and pull request to `main`. |
-| Code analysis | ✅ On  | [SonarCloud](https://sonarcloud.io) checks every push for bugs, code smells and vulnerabilities.                                                                                                                                                                                                                         |
+| Code analysis | ❌ Off | [SonarCloud](https://sonarcloud.io) checks every push for bugs, code smells and vulnerabilities.                                                                                                                                                                                                                         |
 
 ### Security Analysis
 
@@ -171,7 +170,7 @@ This project is working towards the [OpenSSF Best Practices](https://www.bestpra
 
 ### Reporting Vulnerabilities
 
-Please do not open public GitHub issues for security vulnerabilities. Use [GitHub private vulnerability reporting](https://github.com/dpuse/dpuse-connector-mongodb/security/advisories/new) instead. See [SECURITY.md](./SECURITY.md) for the full disclosure policy, contact details, and expected response times.
+Please do not open public GitHub issues for security vulnerabilities. See [SECURITY.md](./SECURITY.md) for how to report one privately, the full disclosure policy, and expected response times.
 
 <!-- QUALITY_SECURITY_END -->
 
